@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Strip hidden utm, fbclid, gclid, si, and referral trackers from links before sharing or opening them.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/url-cleaner.html">
+  <title>URL Tracking Cleaner — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All Privacy Tools</a>
+  <header class="page-heading tool-page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / TOOL</p>
+    <h1>URL Tracking Cleaner &amp; Safety Inspector</h1>
+    <p>Strip hidden utm, fbclid, gclid, si, and referral trackers from links before sharing or opening them.</p>
+  </header>
+
+  <section class="studio-card">
+    <div class="field-head">
+      <label class="field-label" for="uc-input" style="margin-top:0">Paste one or more URLs (one per line)</label>
+      <button class="text-link-btn" id="uc-sample" type="button" style="margin:0">Load sample dirty links</button>
+    </div>
+    <textarea id="uc-input" rows="4" placeholder="https://www.youtube.com/watch?v=...&amp;si=...&#10;https://www.facebook.com/...?fbclid=..."></textarea>
+
+    <div class="checks" style="margin:16px 0">
+      <label><input id="uc-unwrap" type="checkbox" checked> Unwrap Google / Facebook / YouTube / Outlook redirects</label>
+      <label><input id="uc-amazon" type="checkbox" checked> Clean &amp; shorten Amazon product links (/dp/ASIN)</label>
+      <label><input id="uc-hash" type="checkbox"> Also strip #hash fragments</label>
+      <label><input id="uc-strip-all" type="checkbox"> Nuclear mode (strip ALL query parameters)</label>
+    </div>
+
+    <div class="studio-btn-row" style="justify-content:flex-start">
+      <button class="btn solid" id="uc-clean" type="button">Clean URLs</button>
+      <button class="btn" id="uc-copy-all" type="button">Copy all clean URLs</button>
+      <button class="btn" id="uc-clear" type="button">Clear</button>
+    </div>
+
+    <div class="metric-row" id="uc-summary" hidden style="margin-top:20px">
+      <div class="metric-box"><span class="small muted">URLs cleaned</span><strong id="uc-stat-urls">0</strong></div>
+      <div class="metric-box"><span class="small muted">Trackers removed</span><strong id="uc-stat-removed">0</strong></div>
+      <div class="metric-box"><span class="small muted">Characters saved</span><strong id="uc-stat-saved">0</strong></div>
+    </div>
+
+    <div class="exif-list" id="uc-results"></div>
+  </section>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser. The website owner never receives, views, logs, or stores any text, passwords, photos, or data you enter or generate.</p>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="url-cleaner.js" defer></script>
+<script src="tool-pro-addons.js" defer></script>
+</body>
+</html>

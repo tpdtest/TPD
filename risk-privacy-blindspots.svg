@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="THE PRIVACY DESK · EVERYDAY BLIND SPOTS">
+  <defs>
+    <linearGradient id="bg-r9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#131a26"/>
+    </linearGradient>
+    <radialGradient id="gl-r9" cx="72%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#27c281" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#27c281" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gr-r9" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg-r9)"/>
+  <rect width="1200" height="630" fill="url(#gr-r9)"/>
+  <rect width="1200" height="630" fill="url(#gl-r9)"/>
+  <text x="80" y="80" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700" letter-spacing="3">THE PRIVACY DESK · EVERYDAY BLIND SPOTS</text>
+  
+  <rect x="80" y="132" width="440" height="368" rx="24" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="116" y="166" width="184" height="32" rx="16" fill="#e5534b" fill-opacity="0.16" stroke="#e5534b" stroke-opacity="0.48"/>
+  <text x="208" y="187" text-anchor="middle" fill="#ff7b72" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">UNAUDITED HABITS</text>
+  <text x="116" y="246" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="25" font-weight="700">Hidden gaps stay open</text>
+  <rect x="116" y="280" width="368" height="62" rx="14" fill="#0d1117" stroke="#e5534b" stroke-opacity="0.4"/>
+  <text x="138" y="318" fill="#ff7b72" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18.5">Score: 38 / 100 (At Risk)</text>
+  <text x="116" y="394" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">• Forgotten app permissions leak GPS</text>
+<text x="116" y="428" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">• Old accounts lack 2FA protection</text>
+<text x="116" y="462" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">• Default browser settings track you</text>
+
+  <circle cx="600" cy="316" r="34" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <path d="M586 316h28m-10-10l10 10-10 10" fill="none" stroke="#27c281" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="680" y="132" width="440" height="368" rx="24" fill="#161b22" stroke="#27c281" stroke-opacity="0.58" stroke-width="2"/>
+  <rect x="716" y="166" width="206" height="32" rx="16" fill="#27c281" fill-opacity="0.16" stroke="#27c281" stroke-opacity="0.52"/>
+  <text x="819" y="187" text-anchor="middle" fill="#27c281" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">GUIDED SELF-AUDIT</text>
+  <text x="716" y="246" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="25" font-weight="700">Clear priority checklist</text>
+  <rect x="716" y="280" width="368" height="62" rx="14" fill="#0d1117" stroke="#27c281" stroke-opacity="0.45"/>
+  <text x="738" y="318" fill="#27c281" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18.5" font-weight="700">Score: 92 / 100 (Strong)</text>
+  <text x="716" y="394" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">• 18 checks across 6 privacy domains</text>
+<text x="716" y="428" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">• Ranked action plan for quick wins</text>
+<text x="716" y="462" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">• Saved only in your local browser</text>
+
+  <text x="80" y="566" fill="#6e7681" font-family="system-ui,-apple-system,sans-serif" font-size="14.5">theprivacydesk.online · Practical digital privacy education</text>
+</svg>

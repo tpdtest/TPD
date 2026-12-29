@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Compute SHA-256, SHA-512, and SHA-1 checksums locally in your browser to verify file integrity without uploading anything.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/file-hash-verifier.html">
+  <title>File &amp; Text Hash Verifier (SHA-256) — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All privacy tools</a>
+  <header class="tool-page-heading">
+    <p class="eyebrow">ENCRYPTION &amp; INTEGRITY · 100% LOCAL</p>
+    <h1>File &amp; Text Hash Verifier</h1>
+    <p class="muted">Compute SHA-256, SHA-512, and SHA-1 cryptographic checksums locally using Web Crypto. Verify downloaded installers (like Tor, KeePassXC, or Mullvad) against official hashes.</p>
+  </header>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>Zero Uploads:</strong> Files are hashed directly in your browser's memory via <code>crypto.subtle.digest</code>. Nothing ever leaves your device.</p>
+  </div>
+
+  <div class="studio-grid studio-2">
+    <section class="studio-card">
+      <div class="seg-tabs" role="tablist">
+        <button type="button" class="seg-btn active" data-fh-mode="file" aria-selected="true">Verify File</button>
+        <button type="button" class="seg-btn" data-fh-mode="text" aria-selected="false">Hash Text</button>
+      </div>
+
+      <div id="fh-file-panel">
+        <label class="dropzone" id="fh-dropzone" for="fh-file-input">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14a6 6 0 0 0 6 6h13a5 5 0 0 0 .35-9.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
+          <strong>Drop any file here or click to select</strong>
+          <span class="small muted" id="fh-file-meta">ISO, EXE, DMG, PDF, ZIP — hashed 100% locally</span>
+          <input id="fh-file-input" type="file" hidden>
+        </label>
+      </div>
+
+      <div id="fh-text-panel" hidden>
+        <label class="field-label" for="fh-text-input">Input text</label>
+        <textarea id="fh-text-input" rows="5" placeholder="Type or paste any text to hash locally…"></textarea>
+      </div>
+
+      <label class="field-label" for="fh-expected">Compare against official / expected checksum (optional)</label>
+      <input id="fh-expected" type="text" placeholder="Paste official SHA-256, SHA-512, or SHA-1 hex string here…" autocomplete="off" spellcheck="false">
+
+      <div id="fh-match-banner" class="match-banner" hidden></div>
+      <p class="status" id="fh-status" aria-live="polite"></p>
+    </section>
+
+    <section class="studio-card">
+      <p class="eyebrow">COMPUTED CHECKSUMS</p>
+      <div class="hash-output-list">
+        <div class="hash-box">
+          <div class="field-head">
+            <span class="small muted"><strong>SHA-256</strong> (Recommended standard)</span>
+            <button type="button" class="btn btn-sm" data-fh-copy="sha256">Copy</button>
+          </div>
+          <code class="hash-code" id="fh-sha256">—</code>
+        </div>
+
+        <div class="hash-box">
+          <div class="field-head">
+            <span class="small muted"><strong>SHA-512</strong> (High-security 512-bit)</span>
+            <button type="button" class="btn btn-sm" data-fh-copy="sha512">Copy</button>
+          </div>
+          <code class="hash-code" id="fh-sha512">—</code>
+        </div>
+
+        <div class="hash-box">
+          <div class="field-head">
+            <span class="small muted"><strong>SHA-1</strong> (Legacy compatibility)</span>
+            <button type="button" class="btn btn-sm" data-fh-copy="sha1">Copy</button>
+          </div>
+          <code class="hash-code" id="fh-sha1">—</code>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="file-hash-verifier.js" defer></script>
+</body>
+</html>

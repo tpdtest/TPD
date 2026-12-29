@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" role="img" aria-label="How offline TOTP generation works">
+  <rect width="1000" height="320" rx="20" fill="#0d1117"/>
+  <rect x="1" y="1" width="998" height="318" rx="19" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Step 1 -->
+  <rect x="44" y="76" width="248" height="168" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="70" y="114" fill="#6cb6ff" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">1. SHARED SECRET</text>
+  <text x="70" y="152" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="21" font-weight="700">Saved via QR Code</text>
+  <text x="70" y="186" fill="#8b949e" font-family="ui-monospace,monospace" font-size="15">JBSWY3DPEHPK3PXP</text>
+  <text x="70" y="218" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="14">Stored only on your device</text>
+
+  <!-- Plus -->
+  <text x="328" y="170" text-anchor="middle" fill="#6cb6ff" font-family="system-ui,-apple-system,sans-serif" font-size="32" font-weight="700">+</text>
+
+  <!-- Step 2 -->
+  <rect x="364" y="76" width="248" height="168" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="390" y="114" fill="#b5a3ff" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">2. CURRENT TIME</text>
+  <text x="390" y="152" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="21" font-weight="700">30-Second Window</text>
+  <text x="390" y="186" fill="#8b949e" font-family="ui-monospace,monospace" font-size="15">floor(UTC / 30s)</text>
+  <text x="390" y="218" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="14">No internet required</text>
+
+  <!-- Equals -->
+  <text x="648" y="170" text-anchor="middle" fill="#27c281" font-family="system-ui,-apple-system,sans-serif" font-size="32" font-weight="700">=</text>
+
+  <!-- Step 3 -->
+  <rect x="684" y="76" width="272" height="168" rx="16" fill="#161b22" stroke="#27c281" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="710" y="114" fill="#27c281" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">3. ONE-TIME CODE</text>
+  <text x="710" y="162" fill="#27c281" font-family="ui-monospace,monospace" font-size="34" font-weight="700" letter-spacing="4">739 418</text>
+  <text x="710" y="198" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="15">Verified by HMAC-SHA1</text>
+  <text x="710" y="222" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="14">Expires in 30 seconds</text>
+</svg>

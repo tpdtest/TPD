@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Inspect what browser, screen, timezone, WebGL GPU, and Canvas signals your browser exposes locally.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/fingerprint-checker.html">
+  <title>Browser Fingerprint Checker — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All Privacy Tools</a>
+  <header class="page-heading tool-page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / TOOL</p>
+    <h1>Browser Fingerprint Checker</h1>
+    <p>Inspect what browser, screen, timezone, WebGL GPU, and Canvas signals your browser exposes locally.</p>
+  </header>
+
+  <section class="studio-card">
+    <div class="enc-top-bar">
+      <div>
+        <p class="eyebrow" style="margin:0 0 6px">LOCAL BROWSER FINGERPRINT HASH (SHA-256)</p>
+        <code id="fp-hash" style="font-size:1.05rem;word-break:break-all">Calculating…</code>
+      </div>
+      <span class="risk-pill risk-medium" id="fp-exposure">Inspecting…</span>
+    </div>
+
+    <div class="studio-btn-row" style="justify-content:flex-start;margin-top:18px">
+      <button class="btn solid" id="fp-run" type="button">Re-run local audit</button>
+      <button class="btn" id="fp-copy" type="button">Copy JSON report</button>
+    </div>
+
+    <div id="fp-results" hidden style="margin-top:24px">
+      <div class="studio-grid studio-2" style="margin-bottom:20px">
+        <div class="exif-item">
+          <p class="eyebrow" style="margin-top:0">BROWSER &amp; OS SIGNALS</p>
+          <div class="exif-table" id="fp-browser"></div>
+        </div>
+        <div class="exif-item">
+          <p class="eyebrow" style="margin-top:0">DISPLAY &amp; HARDWARE CLUES</p>
+          <div class="exif-table" id="fp-hardware"></div>
+        </div>
+      </div>
+
+      <div class="exif-item">
+        <p class="eyebrow" style="margin-top:0">PRIVACY, TIMEZONE &amp; GPU / CANVAS SIGNALS</p>
+        <div class="exif-table" id="fp-privacy"></div>
+      </div>
+
+      
+      <div class="exif-item" style="margin-top:20px">
+        <p class="eyebrow" style="margin-top:0">TAILORED HARDENING RECOMMENDATIONS</p>
+        <ul class="findings-list" id="fp-tips"></ul>
+      </div>
+
+      <div class="exif-item" style="margin-top:20px">
+        <p class="eyebrow" style="margin-top:0">HOW TO REDUCE FINGERPRINTING</p>
+        <ul class="findings-list">
+          <li class="finding-tip">Use a privacy-hardened browser like Firefox (with Enhanced Tracking Protection Strict), Brave, or Mullvad Browser.</li>
+          <li class="finding-tip">Remember that a VPN hides your IP address, but your browser timezone and screen resolution can still reveal your region or device.</li>
+          <li class="finding-tip">Enable Global Privacy Control (GPC) and avoid installing unnecessary browser extensions that make your setup more unique.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser. The website owner never receives, views, logs, or stores any text, passwords, photos, or data you enter or generate.</p>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="fingerprint-checker.js" defer></script>
+<script src="tool-pro-addons.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="13 browser-local privacy tools by The Privacy Desk — zero uploads, zero tracking.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy tools — The Privacy Desk">
+  <meta property="og:description" content="13 browser-local privacy tools — zero uploads, zero tracking.">
+  <meta property="og:url" content="https://theprivacydesk.online/tools.html">
+  <title>Privacy tools — The Privacy Desk</title>
+  <link rel="icon" href="assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body data-page="tools" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main class="column column-wide" id="main">
+  <header class="page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / PRIVACY TOOLS</p>
+    <h1>Privacy, in<br><em>your hands.</em></h1>
+    <p>Choose a tool below. Everything runs locally on your device — nothing is ever sent to a server.</p>
+  </header>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser using standard Web APIs. The website owner never receives, views, logs, or stores any text, files, passwords, photos, or keys you enter or generate.</p>
+  </div>
+
+  <div class="filters">
+    <label class="sr" for="tools-search">Search privacy tools</label>
+    <input id="tools-search" type="search" placeholder="Search tools (e.g., encrypt, sha-256, 2fa, exif, url, password)…">
+    <div class="pill-tabs" id="tools-cat-pills" aria-label="Filter tools by category"></div>
+    <p class="small muted" id="tools-count" style="margin: 4px 0 0;"></p>
+  </div>
+
+  <p class="empty muted" id="tools-empty" hidden>No privacy tools match your search. Try clearing the search box or choosing “All Tools”.</p>
+
+  <section class="hub-grid" id="hub-grid" aria-label="Privacy tools directory"></section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site-config.js" defer></script>
+<script src="tools-data.js" defer></script>
+<script src="resources.js" defer></script>
+<script src="posts.js" defer></script>
+<script src="layout.js" defer></script>
+<script src="script.js" defer></script>
+<script src="tools-hub.js" defer></script>
+</body>
+</html>

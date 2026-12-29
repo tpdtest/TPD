@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="The Privacy Desk logo">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef1f4"/><stop offset=".48" stop-color="#9299a2"/><stop offset="1" stop-color="#535c66"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#11151a"/>
+  <path d="M39 55V42a25 25 0 0 1 50 0v13" fill="none" stroke="url(#metal)" stroke-width="9" stroke-linecap="round"/>
+  <rect x="27" y="52" width="74" height="58" rx="13" fill="url(#metal)"/>
+  <circle cx="64" cy="77" r="7" fill="#11151a"/>
+  <path d="M64 82v12" stroke="#11151a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M18 18h18M18 18v18M110 18H92M110 18v18M18 110h18M18 110V92M110 110H92M110 110V92" stroke="#d8dde2" stroke-opacity=".32" stroke-width="2" fill="none"/>
+</svg>

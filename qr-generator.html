@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Generate custom QR codes for URLs, Wi-Fi, vCards, WhatsApp, and Email — zero tracking, 100% offline.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/qr-generator.html">
+  <title>Private QR Code Generator — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All Privacy Tools</a>
+  <header class="page-heading tool-page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / TOOL</p>
+    <h1>Private QR Code Generator</h1>
+    <p>Generate custom QR codes for URLs, Wi-Fi, vCards, WhatsApp, and Email — zero tracking, 100% offline.</p>
+  </header>
+
+  <section class="studio-grid studio-2-qr">
+    <div class="studio-card">
+      <p class="eyebrow">1 / CONTENT</p>
+      <div class="pill-tabs" role="tablist" aria-label="QR content type">
+        <button class="pill-btn active" type="button" role="tab" aria-selected="true" data-qr-tab="url">URL</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-qr-tab="text">Text</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-qr-tab="wifi">Wi-Fi</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-qr-tab="vcard">vCard</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-qr-tab="whatsapp">WhatsApp</button>
+        <button class="pill-btn" type="button" role="tab" aria-selected="false" data-qr-tab="email">Email</button>
+      </div>
+
+      <div data-qr-panel="url">
+        <label class="field-label" for="qr-url">Website URL</label>
+        <input id="qr-url" type="url" value="https://theprivacydesk.online/" placeholder="https://example.com">
+      </div>
+
+      <div data-qr-panel="text" hidden>
+        <label class="field-label" for="qr-text">Plain text</label>
+        <textarea id="qr-text" rows="3" placeholder="Enter any text or note...">The Privacy Desk — Your Data, Your Rights.</textarea>
+      </div>
+
+      <div data-qr-panel="wifi" hidden>
+        <div class="form-2col">
+          <div><label class="field-label" for="qr-wifi-ssid">Network Name (SSID)</label><input id="qr-wifi-ssid" type="text" placeholder="MyPrivateWiFi"></div>
+          <div><label class="field-label" for="qr-wifi-pass">Password</label><input id="qr-wifi-pass" type="text" placeholder="Wi-Fi password"></div>
+        </div>
+        <div class="form-2col">
+          <div>
+            <label class="field-label" for="qr-wifi-enc">Security</label>
+            <select id="qr-wifi-enc">
+              <option value="WPA">WPA / WPA2 / WPA3</option>
+              <option value="WEP">WEP</option>
+              <option value="nopass">None (Open)</option>
+            </select>
+          </div>
+          <label class="toggle-row" style="margin-top:34px"><span>Hidden network</span><input id="qr-wifi-hidden" type="checkbox"></label>
+        </div>
+      </div>
+
+      <div data-qr-panel="vcard" hidden>
+        <div class="form-2col">
+          <div><label class="field-label" for="qr-vc-name">Full name</label><input id="qr-vc-name" type="text" placeholder="Jane Doe"></div>
+          <div><label class="field-label" for="qr-vc-org">Organization</label><input id="qr-vc-org" type="text" placeholder="The Privacy Desk"></div>
+        </div>
+        <div class="form-2col">
+          <div><label class="field-label" for="qr-vc-phone">Phone</label><input id="qr-vc-phone" type="tel" placeholder="+880..."></div>
+          <div><label class="field-label" for="qr-vc-email">Email</label><input id="qr-vc-email" type="email" placeholder="contact@theprivacydesk.online"></div>
+        </div>
+        <label class="field-label" for="qr-vc-web">Website</label>
+        <input id="qr-vc-web" type="url" placeholder="https://theprivacydesk.online">
+      </div>
+
+      <div data-qr-panel="whatsapp" hidden>
+        <label class="field-label" for="qr-wa-phone">WhatsApp Number (with country code)</label>
+        <input id="qr-wa-phone" type="tel" placeholder="8801XXXXXXXXX">
+        <label class="field-label" for="qr-wa-msg">Pre-filled message (optional)</label>
+        <input id="qr-wa-msg" type="text" placeholder="Hello!">
+      </div>
+
+      <div data-qr-panel="email" hidden>
+        <label class="field-label" for="qr-em-to">Recipient email</label>
+        <input id="qr-em-to" type="email" value="contact@theprivacydesk.online">
+        <label class="field-label" for="qr-em-sub">Subject</label>
+        <input id="qr-em-sub" type="text" placeholder="Hello">
+        <label class="field-label" for="qr-em-body">Message</label>
+        <textarea id="qr-em-body" rows="2" placeholder="Optional body text..."></textarea>
+      </div>
+
+      <p class="eyebrow" style="margin-top:28px">2 / DESIGN &amp; CUSTOMIZATION</p>
+
+      <div class="qr-design-grid">
+        <div>
+          <span class="field-label">Pattern shape</span>
+          <div class="mini-pills">
+            <button class="mini-btn" type="button" data-qr-shape="square">Square</button>
+            <button class="mini-btn active" type="button" data-qr-shape="rounded">Rounded</button>
+            <button class="mini-btn" type="button" data-qr-shape="dots">Dots</button>
+            <button class="mini-btn" type="button" data-qr-shape="diamond">Diamond</button>
+          </div>
+        </div>
+        <div>
+          <span class="field-label">Corner &amp; Eye shape</span>
+          <div class="mini-pills">
+            <button class="mini-btn" type="button" data-qr-corner="square">Square</button>
+            <button class="mini-btn active" type="button" data-qr-corner="rounded">Rounded</button>
+            <button class="mini-btn" type="button" data-qr-corner="circle">Circle</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="qr-design-grid">
+        <div>
+          <span class="field-label">Frame</span>
+          <div class="mini-pills">
+            <button class="mini-btn" type="button" data-qr-frame="none">None</button>
+            <button class="mini-btn" type="button" data-qr-frame="border">Border</button>
+            <button class="mini-btn active" type="button" data-qr-frame="label">Scan Me</button>
+          </div>
+        </div>
+        <div id="qr-frame-text-wrap">
+          <label class="field-label" for="qr-frame-text">Frame label</label>
+          <input id="qr-frame-text" type="text" value="SCAN ME" maxlength="24">
+        </div>
+      </div>
+
+      <div class="color-grid">
+        <div>
+          <label class="field-label" for="qr-fg">Foreground</label>
+          <div class="color-pair"><input id="qr-fg" type="color" value="#11151a"><input id="qr-fg-hex" type="text" value="#11151A" aria-label="Foreground hex"></div>
+        </div>
+        <div>
+          <label class="field-label" for="qr-eye-color">Corner Eyes</label>
+          <div class="color-pair"><input id="qr-eye-color" type="color" value="#11151a"><input id="qr-eye-hex" type="text" value="#11151A" aria-label="Eye color hex"></div>
+        </div>
+        <div>
+          <label class="field-label" for="qr-bg">Background</label>
+          <div class="color-pair"><input id="qr-bg" type="color" value="#ffffff"><input id="qr-bg-hex" type="text" value="#FFFFFF" aria-label="Background hex"></div>
+        </div>
+      </div>
+
+      <label class="toggle-row" style="margin-top:14px"><span>Transparent background</span><input id="qr-transparent" type="checkbox"></label>
+
+      <label class="field-label" for="qr-ecc">Error correction: <strong id="qr-ecc-out">Balanced (M)</strong></label>
+      <input id="qr-ecc" type="range" min="0" max="3" value="1">
+
+      <div class="logo-upload-row">
+        <label class="field-label" for="qr-logo-file">Center logo (optional — stays local)</label>
+        <div class="studio-btn-row">
+          <input id="qr-logo-file" type="file" accept="image/*">
+          <button class="btn btn-sm" id="qr-logo-clear" type="button" hidden>Remove logo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="studio-card qr-preview-col">
+      <p class="eyebrow">LIVE PREVIEW</p>
+      <div class="qr-canvas-box" id="qr-preview" aria-label="QR code preview"></div>
+      <p class="small muted" id="qr-meta"></p>
+      <p class="warn-box" id="qr-contrast-warn" hidden></p>
+
+      <div class="form-2col" style="width:100%;margin-top:14px">
+        <div>
+          <label class="field-label" for="qr-format">Format</label>
+          <select id="qr-format">
+            <option value="png">PNG Image</option>
+            <option value="svg">Vector SVG</option>
+            <option value="pdf">Print PDF</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="qr-res">PNG Resolution</label>
+          <select id="qr-res">
+            <option value="512">512 px</option>
+            <option value="1024" selected>1024 px</option>
+            <option value="2048">2048 px (HD)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="studio-btn-row" style="width:100%;margin-top:16px">
+        <button class="btn solid" id="qr-download" type="button" style="flex:1">Download QR</button>
+        <button class="btn" id="qr-copy-img" type="button">Copy image</button>
+      </div>
+      <p class="status" id="qr-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser. The website owner never receives, views, logs, or stores any text, passwords, photos, or data you enter or generate.</p>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="qr-lib.js" defer></script>
+<script src="qr-generator.js" defer></script>
+<script src="tool-pro-addons.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Inspect hidden GPS location, camera EXIF, and AI metadata chunks, then strip them cleanly inside your browser.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/photo-metadata-remover.html">
+  <title>Photo Metadata / EXIF Remover — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All Privacy Tools</a>
+  <header class="page-heading tool-page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / TOOL</p>
+    <h1>Photo Metadata / EXIF Remover</h1>
+    <p>Inspect hidden GPS location, camera EXIF, and AI metadata chunks, then strip them cleanly inside your browser.</p>
+  </header>
+
+  <section class="studio-card">
+    <div class="dropzone" id="exif-drop" role="button" tabindex="0" aria-label="Drop or select photos to inspect and clean">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 15v4H5v-4H3v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4h-2zM11 5.83 8.41 8.41 7 7l5-5 5 5-1.41 1.41L13 5.83V16h-2V5.83z"/></svg>
+      <strong>Drop photos here or click to browse</strong>
+      <span class="muted small">Supports JPEG, PNG, and WebP · Batch multiple photos · 100% offline processing</span>
+      <input id="exif-input" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+    </div>
+
+    <div class="exif-controls">
+      <div>
+        <label class="field-label" for="exif-format">Output format</label>
+        <select id="exif-format">
+          <option value="original">Keep original format</option>
+          <option value="image/jpeg">JPEG (.jpg)</option>
+          <option value="image/png">PNG (.png)</option>
+          <option value="image/webp">WebP (.webp)</option>
+        </select>
+      </div>
+      <div>
+        <label class="field-label" for="exif-quality">Export quality: <strong id="exif-quality-out">95%</strong></label>
+        <input id="exif-quality" type="range" min="70" max="100" value="95">
+      </div>
+    </div>
+
+    <div class="studio-btn-row" id="exif-actions-bar" hidden style="margin-top:20px">
+      <button class="btn solid" id="exif-strip-all" type="button">Strip Metadata from All</button>
+      <button class="btn" id="exif-download-all" type="button">Download All Clean</button>
+      <button class="btn" id="exif-clear" type="button">Clear list</button>
+    </div>
+    <p class="status" id="exif-status" aria-live="polite"></p>
+    <div class="exif-list" id="exif-list"></div>
+  </section>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser. The website owner never receives, views, logs, or stores any text, passwords, photos, or data you enter or generate.</p>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="photo-metadata-remover.js" defer></script>
+<script src="tool-pro-addons.js" defer></script>
+</body>
+</html>

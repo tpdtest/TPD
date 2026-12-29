@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Run an 18-point interactive digital privacy audit across 6 domains to calculate your Privacy Score and prioritized action plan locally.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/privacy-checkup.html">
+  <title>Interactive Privacy Checkup — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All privacy tools</a>
+  <header class="tool-page-heading">
+    <p class="eyebrow">AUDIT &amp; CHECKUP · 100% LOCAL</p>
+    <h1>Interactive Privacy Checkup</h1>
+    <p class="muted">Check off the habits you already practice across 6 key privacy domains to get your live Privacy Score and a personalized priority action plan.</p>
+  </header>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>Private Self-Audit:</strong> Your answers are stored strictly inside your own browser's local storage so you can track progress over time — wipe them anytime in one click.</p>
+  </div>
+
+  <div class="studio-grid studio-2">
+    <section id="pc-domains" class="pc-domains-col"></section>
+
+    <aside class="studio-card studio-gauge-card qr-preview-col">
+      <p class="eyebrow">YOUR PRIVACY SCORE</p>
+      <div class="gauge-wrap">
+        <svg class="gauge-svg" viewBox="0 0 200 120" aria-hidden="true">
+          <path class="gauge-bg" d="M 20 105 A 80 80 0 0 1 180 105"/>
+          <path class="gauge-arc" id="pc-gauge-arc" d="M 20 105 A 80 80 0 0 1 180 105" stroke-dasharray="251" stroke-dashoffset="251"/>
+        </svg>
+        <div class="pc-score-num" id="pc-score-num">0 / 100</div>
+        <span class="gauge-badge" id="pc-badge">Needs Hardening</span>
+      </div>
+      <p class="small muted" id="pc-completed">0 of 18 checks completed</p>
+
+      <div class="pc-priority-wrap">
+        <p class="eyebrow" style="text-align:left; margin: 18px 0 8px;">TOP NEXT ACTIONS</p>
+        <ul class="findings-list" id="pc-actions" style="text-align:left;"></ul>
+      </div>
+
+      <div class="studio-btn-row" style="margin-top: 20px;">
+        <button type="button" class="btn solid btn-sm" id="pc-export">Download Report (.txt)</button>
+        <button type="button" class="btn btn-sm" id="pc-reset">Wipe Local Data</button>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="privacy-checkup.js" defer></script>
+</body>
+</html>

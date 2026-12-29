@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Encrypt and decrypt sensitive notes locally using Web Crypto AES-256-GCM / AES-CBC and PBKDF2-SHA256.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/text-encryptor.html">
+  <title>Local Text Encryptor (AES-GCM) — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All Privacy Tools</a>
+  <header class="page-heading tool-page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / TOOL</p>
+    <h1>Local Text &amp; File Encryptor (AES-GCM)</h1>
+    <p>Encrypt and decrypt sensitive notes locally using Web Crypto AES-256-GCM / AES-CBC and PBKDF2-SHA256.</p>
+  </header>
+
+  <section class="studio-card enc-studio">
+    <div class="enc-top-bar">
+      <div class="seg-tabs" role="tablist" aria-label="Encryption mode">
+        <button class="seg-btn active" type="button" role="tab" aria-selected="true" data-enc-mode="encrypt">Encrypt</button>
+        <button class="seg-btn" type="button" role="tab" aria-selected="false" data-enc-mode="decrypt">Decrypt</button>
+      </div>
+      <span class="local-pill">Web Crypto · PBKDF2-SHA256 (600k iter)</span>
+    </div>
+
+    <label class="field-label" for="enc-pass">Secret Passphrase</label>
+    <div class="input-row">
+      <input id="enc-pass" type="password" placeholder="Enter a strong secret passphrase..." autocomplete="off">
+      <button class="btn" id="enc-toggle-pass" type="button">Show</button>
+      <button class="btn" id="enc-gen-pass" type="button">Generate</button>
+    </div>
+    <div class="strength-bar-track"><div class="strength-bar-fill" id="enc-pass-bar"></div></div>
+    <p class="small muted" id="enc-pass-hint" style="margin:6px 0 0">Use a strong passphrase (12+ characters recommended).</p>
+
+    <div class="enc-options-row" id="enc-cipher-row">
+      <div class="enc-opt-group">
+        <span class="small muted">Cipher</span>
+        <div class="mini-pills">
+          <button class="mini-btn active" type="button" data-enc-cipher="AES-GCM">AES-GCM</button>
+          <button class="mini-btn" type="button" data-enc-cipher="AES-CBC">AES-CBC</button>
+        </div>
+      </div>
+      <div class="enc-opt-group">
+        <span class="small muted">Key size</span>
+        <div class="mini-pills">
+          <button class="mini-btn" type="button" data-enc-bits="128">128-bit</button>
+          <button class="mini-btn active" type="button" data-enc-bits="256">256-bit</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="field-head">
+      <label class="field-label" for="enc-input" id="enc-input-label">Plaintext</label>
+      <span class="small muted" id="enc-char-count">0 chars</span>
+    </div>
+    <textarea id="enc-input" rows="6" placeholder="Enter secret text to encrypt..."></textarea>
+
+    <div class="studio-btn-row" style="margin-top:16px">
+      <button class="btn solid" id="enc-run" type="button">Encrypt locally</button>
+      <button class="btn" id="enc-clear" type="button">Clear</button>
+    </div>
+    <p class="status" id="enc-status" aria-live="polite"></p>
+
+    <div id="enc-out-wrap" hidden style="margin-top:20px">
+      <label class="field-label" for="enc-output" id="enc-out-label">Encrypted output</label>
+      <textarea id="enc-output" rows="5" readonly></textarea>
+      <div class="studio-btn-row" style="margin-top:12px">
+        <button class="btn solid" id="enc-copy-out" type="button">Copy output</button>
+        <button class="btn" id="enc-download-out" type="button">Download .txt</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser. The website owner never receives, views, logs, or stores any text, passwords, photos, or data you enter or generate.</p>
+  </div>
+
+  <section class="studio-card" style="margin-top: 22px;">
+    <div class="enc-top-bar">
+      <div>
+        <p class="eyebrow" style="margin:0 0 4px">BONUS · LOCAL FILE VAULT</p>
+        <h2 style="margin:0; font-size:1.3rem;">Encrypt or Decrypt Any Local File</h2>
+      </div>
+      <span class="local-pill">AES-GCM · .tpdenc</span>
+    </div>
+    <p class="small muted" style="margin: 10px 0 14px;">Uses the secret passphrase entered above. Select any file (PDF, image, archive, document) to encrypt it into a <code>.tpdenc</code> file, or select a <code>.tpdenc</code> file to decrypt and restore it locally.</p>
+    <div class="studio-btn-row" style="justify-content:flex-start;">
+      <label class="btn solid" for="enc-file-input" style="cursor:pointer;">Select file to encrypt / decrypt</label>
+      <input id="enc-file-input" type="file" hidden>
+    </div>
+    <p class="status" id="enc-file-status" aria-live="polite"></p>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="text-encryptor.js" defer></script>
+<script src="tool-pro-addons.js" defer></script>
+</body>
+</html>

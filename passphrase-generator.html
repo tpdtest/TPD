@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Build high-entropy Diceware-style passphrases that are easy to remember and hard to crack.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/passphrase-generator.html">
+  <title>Passphrase Generator — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All Privacy Tools</a>
+  <header class="page-heading tool-page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / TOOL</p>
+    <h1>Passphrase Generator</h1>
+    <p>Build high-entropy Diceware-style passphrases that are easy to remember and hard to crack.</p>
+  </header>
+
+  <section class="studio-grid studio-3">
+    <div class="studio-card">
+      <p class="eyebrow">PASSPHRASE OPTIONS</p>
+      <label class="field-label" for="pp-count">Word count: <strong id="pp-count-out">5</strong> words</label>
+      <input id="pp-count" type="range" min="3" max="12" value="5">
+
+      <label class="field-label" for="pp-sep">Word separator</label>
+      <select id="pp-sep">
+        <option value="-">Hyphen (-)</option>
+        <option value=".">Dot (.)</option>
+        <option value="_">Underscore (_)</option>
+        <option value=" ">Space</option>
+        <option value="/">Slash (/)</option>
+        <option value="rand-num">Random digit (0–9)</option>
+      </select>
+
+      <label class="field-label" for="pp-cap">Capitalization</label>
+      <select id="pp-cap">
+        <option value="title">Title Case</option>
+        <option value="lower">lowercase</option>
+        <option value="upper">UPPERCASE</option>
+        <option value="random">One Random UPPER</option>
+      </select>
+
+      <div class="toggle-list">
+        <label class="toggle-row"><span>Add a 2-digit number</span><input id="pp-num" type="checkbox" checked></label>
+        <label class="toggle-row"><span>Add a random symbol</span><input id="pp-sym" type="checkbox"></label>
+      </div>
+    </div>
+
+    <div class="studio-card studio-center">
+      <p class="eyebrow">GENERATED PASSPHRASE</p>
+      <div class="pw-showcase" id="pp-display"></div>
+      <div class="studio-btn-row">
+        <button class="btn solid" id="pp-copy" type="button">Copy passphrase</button>
+        <button class="btn" id="pp-regen" type="button">Regenerate</button>
+      </div>
+      <button class="text-link-btn" id="pp-bulk-btn" type="button">Generate 5 passphrases at once</button>
+      <p class="status" id="pp-status" aria-live="polite"></p>
+      <div class="bulk-wrap" id="pp-bulk-wrap" hidden>
+        <p class="eyebrow">BULK LIST</p>
+        <div id="pp-bulk-list"></div>
+      </div>
+    </div>
+
+    <div class="studio-card studio-gauge-card">
+      <p class="eyebrow">SECURITY SCORE</p>
+      <div class="gauge-wrap">
+        <svg class="gauge-svg" viewBox="0 0 180 105" aria-hidden="true">
+          <path class="gauge-bg" d="M 20 90 A 70 70 0 0 1 160 90"/>
+          <path class="gauge-arc" id="pp-gauge-arc" d="M 20 90 A 70 70 0 0 1 160 90" stroke-dasharray="220" stroke-dashoffset="40"/>
+        </svg>
+        <span class="gauge-badge" id="pp-badge">Strong</span>
+      </div>
+      <p class="crack-headline"><strong id="pp-crack">Thousands of years</strong><br><span class="muted small">estimated offline crack time</span></p>
+      <p class="small muted" id="pp-entropy"></p>
+    </div>
+  </section>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>100% Private &amp; Browser-Local:</strong> Every tool runs directly inside your browser. The website owner never receives, views, logs, or stores any text, passwords, photos, or data you enter or generate.</p>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="passphrase-generator.js" defer></script>
+<script src="tool-pro-addons.js" defer></script>
+</body>
+</html>

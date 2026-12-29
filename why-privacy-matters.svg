@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Introduction to digital privacy and human rights">
+  <defs>
+    <linearGradient id="bg0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#141826"/>
+    </linearGradient>
+    <radialGradient id="glow0" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#6d4aff" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#27c281" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid0" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg0)"/>
+  <rect width="1200" height="630" fill="url(#grid0)"/>
+  <rect width="1200" height="630" fill="url(#glow0)"/>
+
+  <!-- Concentric rings -->
+  <circle cx="600" cy="322" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5"/>
+  <circle cx="600" cy="322" r="150" fill="none" stroke="#6d4aff" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="600" cy="322" r="96" fill="#161b26" stroke="#b5a3ff" stroke-opacity="0.55" stroke-width="2.5"/>
+
+  <!-- Central Shield + Lock -->
+  <path d="M600 258l50 22v36c0 34-21 63-50 76-29-13-50-42-50-76v-36l50-22z" fill="#6d4aff" fill-opacity="0.22" stroke="#b5a3ff" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="582" y="314" width="36" height="28" rx="6" fill="#e6edf3"/>
+  <path d="M589 314v-9a11 11 0 0 1 22 0v9" fill="none" stroke="#e6edf3" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="600" cy="328" r="4" fill="#6d4aff"/>
+
+  <!-- Left / Right minimal pillar labels -->
+  <rect x="86" y="274" width="244" height="96" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="114" y="314" fill="#27c281" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">HUMAN RIGHT</text>
+  <text x="114" y="346" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Autonomy &amp; Dignity</text>
+
+  <rect x="870" y="274" width="244" height="96" rx="18" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <text x="898" y="314" fill="#6cb6ff" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">PRIVACY BY DESIGN</text>
+  <text x="898" y="346" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Your Data, Your Rules</text>
+
+  <text x="86" y="88" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="3">THE PRIVACY DESK · INTRODUCTION</text>
+  <text x="600" y="572" text-anchor="middle" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="17" letter-spacing="0.5">Privacy is not about having something to hide — it is about choosing what you share.</text>
+</svg>

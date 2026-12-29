@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Four pillars of a calm everyday digital privacy setup">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e13"/>
+      <stop offset="100%" stop-color="#141a22"/>
+    </linearGradient>
+    <pattern id="grid5" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg5)"/>
+  <rect width="1200" height="630" fill="url(#grid5)"/>
+
+  <text x="86" y="88" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="3">THE PRIVACY DESK · 15-MINUTE STARTER SETUP</text>
+
+  <!-- 4 Pillar Cards -->
+  <rect x="86" y="140" width="496" height="196" rx="20" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="118" y="172" width="48" height="48" rx="12" fill="#27c281" fill-opacity="0.16"/>
+  <path d="M142 184a7 7 0 0 0-7 7v4h-2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2v-10a2 2 0 0 0-2-2h-2v-4a7 7 0 0 0-7-7zm-4 11v-4a4 4 0 1 1 8 0v4h-8z" fill="#27c281"/>
+  <text x="184" y="196" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Unique Passwords</text>
+  <text x="184" y="226" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">One password manager stops credential</text>
+  <text x="184" y="250" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">stuffing across breached websites.</text>
+
+  <rect x="618" y="140" width="496" height="196" rx="20" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="650" y="172" width="48" height="48" rx="12" fill="#6d4aff" fill-opacity="0.2"/>
+  <path d="M674 182l14 6v10c0 10-6 18-14 22-8-4-14-12-14-22v-10l14-6z" fill="#b5a3ff"/>
+  <text x="716" y="196" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">App-Based 2FA</text>
+  <text x="716" y="226" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">Protect email and banking with offline</text>
+  <text x="716" y="250" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">TOTP codes instead of SMS texts.</text>
+
+  <rect x="86" y="368" width="496" height="196" rx="20" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="118" y="400" width="48" height="48" rx="12" fill="#539bf5" fill-opacity="0.18"/>
+  <circle cx="142" cy="424" r="14" fill="none" stroke="#6cb6ff" stroke-width="3"/>
+  <path d="M128 424h28M142 410c4 4 6 9 6 14s-2 10-6 14c-4-4-6-9-6-14s2-10 6-14z" fill="none" stroke="#6cb6ff" stroke-width="2"/>
+  <text x="184" y="424" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Private Browser &amp; Search</text>
+  <text x="184" y="454" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">Block third-party ad trackers and stop</text>
+  <text x="184" y="478" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">search profiling by default.</text>
+
+  <rect x="618" y="368" width="496" height="196" rx="20" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="650" y="400" width="48" height="48" rx="12" fill="#e5a93c" fill-opacity="0.18"/>
+  <rect x="660" y="413" width="28" height="22" rx="4" fill="none" stroke="#e5a93c" stroke-width="2.5"/>
+  <path d="M661 416l13 9 13-9" fill="none" stroke="#e5a93c" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="716" y="424" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700">Email Aliases &amp; Permissions</text>
+  <text x="716" y="454" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">Mask your inbox on sign-ups and trim</text>
+  <text x="716" y="478" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">unnecessary camera or GPS permissions.</text>
+</svg>

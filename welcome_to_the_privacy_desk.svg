@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Welcome to The Privacy Desk — Your Data, Your Rights. You Deserve Privacy.">
+  <defs>
+    <linearGradient id="tpd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="55%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#151326"/>
+    </linearGradient>
+    <radialGradient id="tpd-glow-p" cx="28%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#6d4aff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6d4aff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tpd-glow-g" cx="80%" cy="62%" r="42%">
+      <stop offset="0%" stop-color="#27c281" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#27c281" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tpd-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#tpd-bg)"/>
+  <rect width="1200" height="630" fill="url(#tpd-grid)"/>
+  <rect width="1200" height="630" fill="url(#tpd-glow-p)"/>
+  <rect width="1200" height="630" fill="url(#tpd-glow-g)"/>
+
+  <!-- Subtle eyebrow -->
+  <text x="80" y="76" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700" letter-spacing="3.2">THE PRIVACY DESK · INTRODUCTION</text>
+
+  <!-- Left Hero Column -->
+  <rect x="80" y="138" width="168" height="32" rx="16" fill="#6d4aff" fill-opacity="0.16" stroke="#b5a3ff" stroke-opacity="0.45" stroke-width="1.2"/>
+  <circle cx="100" cy="154" r="4.5" fill="#27c281"/>
+  <text x="114" y="159" fill="#c4b5fd" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2">ZERO TRACKING</text>
+
+  <text x="80" y="242" fill="#f0f6fc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">Welcome to</text>
+  <text x="80" y="302" fill="#b5a3ff" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8">The Privacy Desk</text>
+
+  <text x="80" y="358" fill="#c9d1d9" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="22" font-weight="600">Your Data, Your Rights. You Deserve Privacy.</text>
+  <text x="80" y="396" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17">Plain-language privacy education, vetted open alternatives,</text>
+  <text x="80" y="422" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17">and free tools that run 100% locally in your browser.</text>
+
+  <!-- Minimal domain pill -->
+  <rect x="80" y="468" width="248" height="44" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="104" cy="490" r="5" fill="#27c281"/>
+  <text x="120" y="496" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15.5" font-weight="600">theprivacydesk.online</text>
+
+  <!-- Right Feature Card Stack -->
+  <!-- Card 1: Clear Education -->
+  <rect x="692" y="138" width="428" height="114" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.8"/>
+  <rect x="722" y="170" width="50" height="50" rx="13" fill="#6d4aff" fill-opacity="0.18"/>
+  <path d="M737 183h15a4 4 0 0 1 4 4v18a3 3 0 0 0-3-3h-16v-19zm19 0h2v20h-2" fill="none" stroke="#b5a3ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="792" y="188" fill="#f0f6fc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20" font-weight="700">Clear Education</text>
+  <text x="792" y="216" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15">Jargon-free guides &amp; everyday habits</text>
+
+  <!-- Card 2: Vetted Resources -->
+  <rect x="692" y="274" width="428" height="114" rx="20" fill="#161b22" stroke="#30363d" stroke-width="1.8"/>
+  <rect x="722" y="306" width="50" height="50" rx="13" fill="#539bf5" fill-opacity="0.18"/>
+  <path d="M747 316l13 5.5v9c0 8.5-5.5 15.5-13 18.5-7.5-3-13-10-13-18.5v-9l13-5.5z" fill="none" stroke="#6cb6ff" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M741.5 331.5l3.8 3.8 7.5-7.8" fill="none" stroke="#6cb6ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="792" y="324" fill="#f0f6fc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20" font-weight="700">Vetted Resources</text>
+  <text x="792" y="352" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15">Private alternatives to everyday apps</text>
+
+  <!-- Card 3: Local Privacy Tools -->
+  <rect x="692" y="410" width="428" height="114" rx="20" fill="#161b22" stroke="#27c281" stroke-opacity="0.45" stroke-width="1.8"/>
+  <rect x="722" y="442" width="50" height="50" rx="13" fill="#27c281" fill-opacity="0.16"/>
+  <rect x="735" y="463" width="24" height="18" rx="4" fill="none" stroke="#27c281" stroke-width="2.3"/>
+  <path d="M740 463v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#27c281" stroke-width="2.3" stroke-linecap="round"/>
+  <circle cx="747" cy="472" r="2.2" fill="#27c281"/>
+  <text x="792" y="460" fill="#f0f6fc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="20" font-weight="700">Browser-Local Tools</text>
+  <text x="792" y="488" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15">Zero uploads · zero cookies · zero ads</text>
+
+  <!-- Bottom hairline -->
+  <line x1="80" y1="564" x2="1120" y2="564" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <text x="80" y="592" fill="#6e7681" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" letter-spacing="0.4">Independent nonprofit initiative dedicated to online privacy &amp; internet freedom</text>
+  <text x="1120" y="592" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">100% CLIENT-SIDE</text>
+</svg>

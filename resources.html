@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Curated privacy-friendly alternatives with official brand icons, myths vs. facts, quick guides, glossary, and interactive starter packs from The Privacy Desk.">
+  <link rel="canonical" href="https://theprivacydesk.online/resources.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Resources — The Privacy Desk">
+  <meta property="og:description" content="Privacy-friendly alternatives, quick guides, myths vs. facts, and essential glossary.">
+  <meta property="og:url" content="https://theprivacydesk.online/resources.html">
+  <title>Resources — The Privacy Desk</title>
+  <link rel="icon" href="assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+</head>
+<body data-page="resources" data-base="">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main class="column column-xl" id="main">
+  <header class="page-heading">
+    <p class="eyebrow">THE PRIVACY DESK / RESOURCES</p>
+    <h1>Better tools,<br><em>clearer choices.</em></h1>
+    <p>Practical privacy-friendly alternatives to everyday apps, clear myths vs. facts, quick guides, and essential terms for every internet user.</p>
+    <p class="res-independent-note">Independent recommendations — no sponsored listings, affiliate links, or third-party icon trackers.</p>
+  </header>
+
+  <nav class="res-jump-nav" aria-label="Resource sections">
+    <a class="pill-btn active" href="#alternatives">Privacy Alternatives</a>
+    <a class="pill-btn" href="#starter-packs">Starter Packs</a>
+    <a class="pill-btn" href="#myths">Myths vs. Facts</a>
+    <a class="pill-btn" href="#guides">Quick Guides</a>
+    <a class="pill-btn" href="#glossary">Privacy Glossary</a>
+  </nav>
+
+  <section class="res-section" id="alternatives">
+    <div class="res-section-head">
+      <p class="eyebrow">SWITCH TO PRIVACY-FIRST APPS</p>
+      <h2>Privacy-Friendly Alternatives</h2>
+      <p class="muted">Search by app you want to replace (e.g. “Gmail”, “Chrome”, “WhatsApp”, “Switzerland”) or filter by category, skill level, and license.</p>
+    </div>
+
+    <div class="res-toolbar">
+      <div class="filters" style="margin-bottom: 12px;">
+        <label class="sr" for="res-search">Search privacy alternatives</label>
+        <input id="res-search" type="search" placeholder="Search alternatives (e.g., Proton, Gmail, Chrome, Switzerland, 2FA)…">
+      </div>
+      <div class="res-filter-bar">
+        <div class="mini-pills" style="margin:0;">
+          <button type="button" class="mini-btn active" data-res-level="all">All Levels</button>
+          <button type="button" class="mini-btn" data-res-level="beginner">Beginner</button>
+          <button type="button" class="mini-btn" data-res-level="intermediate">Intermediate</button>
+          <button type="button" class="mini-btn" data-res-level="advanced">Advanced</button>
+        </div>
+        <div class="res-toggles">
+          <label class="res-check-pill"><input type="checkbox" id="res-only-oss"> <span>Open Source only</span></label>
+          <label class="res-check-pill"><input type="checkbox" id="res-only-free"> <span>Free tier</span></label>
+        </div>
+      </div>
+    </div>
+
+    <div class="pill-tabs" id="res-cat-pills" aria-label="Filter alternatives by category"></div>
+    <p class="small muted" id="res-alt-count" style="margin: 0 0 8px;"></p>
+    <div id="res-alternatives"></div>
+  </section>
+
+  <section class="res-section" id="starter-packs">
+    <div class="res-section-head">
+      <p class="eyebrow">INTERACTIVE MIGRATION CHECKLIST</p>
+      <h2>Starter Packs</h2>
+      <p class="muted">Check off each swap as you go — progress stays 100% private in your browser's local storage.</p>
+    </div>
+    <div class="res-grid res-grid-3" id="res-packs"></div>
+  </section>
+
+  <section class="res-section" id="myths">
+    <div class="res-section-head">
+      <p class="eyebrow">CLEAR THE CONFUSION</p>
+      <h2>Privacy Myths vs. Facts</h2>
+      <p class="muted">Common assumptions that leave everyday users exposed — and what actually protects you.</p>
+    </div>
+    <div class="res-grid res-grid-3" id="res-myths"></div>
+  </section>
+
+  <section class="res-section" id="guides">
+    <div class="res-section-head">
+      <p class="eyebrow">PRACTICAL PLAYBOOKS</p>
+      <h2>Quick Privacy Guides</h2>
+      <p class="muted">Short, actionable habits you can apply in minutes.</p>
+    </div>
+    <div class="res-grid res-grid-2" id="res-guides"></div>
+  </section>
+
+  <section class="res-section" id="glossary">
+    <div class="res-section-head">
+      <p class="eyebrow">PLAIN-LANGUAGE TERMS</p>
+      <h2>Privacy Glossary</h2>
+      <p class="muted">Essential digital privacy terms explained simply.</p>
+    </div>
+    <div class="filters" style="max-width: 440px;">
+      <label class="sr" for="res-gloss-search">Filter glossary terms</label>
+      <input id="res-gloss-search" type="search" placeholder="Filter glossary terms…">
+    </div>
+    <div class="res-grid res-grid-3" id="res-glossary"></div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site-config.js" defer></script>
+<script src="tools-data.js" defer></script>
+<script src="brand-icons.js" defer></script>
+<script src="resources.js" defer></script>
+<script src="posts.js" defer></script>
+<script src="layout.js" defer></script>
+<script src="script.js" defer></script>
+<script src="resources-app.js" defer></script>
+</body>
+</html>

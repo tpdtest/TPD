@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Email aliases shielding a private primary inbox">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1017"/>
+      <stop offset="100%" stop-color="#171426"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="55%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#6d4aff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6d4aff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg2)"/>
+  <rect width="1200" height="630" fill="url(#grid2)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <text x="86" y="88" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="3">THE PRIVACY DESK · IDENTITY &amp; ALIASES</text>
+
+  <!-- Alias Pills (Left) -->
+  <rect x="86" y="156" width="350" height="74" rx="16" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <circle cx="122" cy="193" r="10" fill="#27c281"/>
+  <text x="148" y="199" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="19">shop.a4k@alias.me</text>
+
+  <rect x="86" y="278" width="350" height="74" rx="16" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <circle cx="122" cy="315" r="10" fill="#6cb6ff"/>
+  <text x="148" y="321" fill="#e6edf3" font-family="ui-monospace,monospace" font-size="19">news.9x2@alias.me</text>
+
+  <rect x="86" y="400" width="350" height="74" rx="16" fill="#161b22" stroke="#e5534b" stroke-opacity="0.65" stroke-width="2"/>
+  <circle cx="122" cy="437" r="10" fill="#e5534b"/>
+  <text x="148" y="443" fill="#ff7b72" font-family="ui-monospace,monospace" font-size="19" text-decoration="line-through">promo.7q@alias.me</text>
+
+  <!-- Connecting lines -->
+  <path d="M436 193 C510 193, 520 315, 595 315" fill="none" stroke="#27c281" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M436 315 L595 315" fill="none" stroke="#6cb6ff" stroke-width="3"/>
+  <path d="M436 437 C500 437, 510 385, 550 365" fill="none" stroke="#e5534b" stroke-width="2.5" stroke-opacity="0.6" stroke-dasharray="4 6"/>
+  <path d="M542 356l16 16M558 356l-16 16" stroke="#ff7b72" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Center Shield -->
+  <circle cx="645" cy="315" r="68" fill="#1b1830" stroke="#6d4aff" stroke-width="3"/>
+  <path d="M645 273l34 15v26c0 24-15 44-34 52-19-8-34-28-34-52v-26l34-15z" fill="#6d4aff" fill-opacity="0.25" stroke="#b5a3ff" stroke-width="3"/>
+  <path d="M633 316l9 9 18-19" fill="none" stroke="#e6edf3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Forward arrow -->
+  <path d="M713 315h72m-12-12l12 12-12 12" fill="none" stroke="#b5a3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Primary Private Inbox (Right) -->
+  <rect x="804" y="218" width="310" height="194" rx="22" fill="#161b22" stroke="#b5a3ff" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="836" y="266" fill="#b5a3ff" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">REAL INBOX (HIDDEN)</text>
+  <text x="836" y="314" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="26" font-weight="700">you@private.mail</text>
+  <text x="836" y="356" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">Zero direct exposure.</text>
+  <text x="836" y="382" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="16">Disable leaked aliases in 1 click.</text>
+</svg>

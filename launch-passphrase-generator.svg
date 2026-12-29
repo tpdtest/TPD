@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="THE PRIVACY DESK · TOOL LAUNCH">
+  <defs>
+    <linearGradient id="bg-l7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#121826"/>
+    </linearGradient>
+    <radialGradient id="gl-l7" cx="76%" cy="44%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gr-l7" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg-l7)"/>
+  <rect width="1200" height="630" fill="url(#gr-l7)"/>
+  <rect width="1200" height="630" fill="url(#gl-l7)"/>
+  <text x="80" y="80" fill="#8b949e" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="14" font-weight="700" letter-spacing="3">THE PRIVACY DESK · TOOL LAUNCH</text>
+  
+  <rect x="80" y="132" width="194" height="32" rx="16" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.52"/>
+  <circle cx="100" cy="148" r="4.5" fill="#34d399"/>
+  <text x="114" y="153" fill="#34d399" font-family="system-ui,-apple-system,sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2">100% BROWSER-LOCAL</text>
+
+  <text x="80" y="232" fill="#f0f6fc" font-family="system-ui,-apple-system,sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">Diceware</text>
+  <text x="80" y="286" fill="#34d399" font-family="system-ui,-apple-system,sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">Passphrase Generator</text>
+
+  <text x="80" y="346" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="19">Build multi-word passphrases that are easy to</text>
+  <text x="80" y="376" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="17.5">remember, fast to type, and hard to crack.</text>
+
+  <rect x="80" y="408" width="212" height="36" rx="10" fill="#161b22" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="98" y="431" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14">Zero uploads · Free</text>
+
+  
+  <rect x="80" y="468" width="160" height="38" rx="19" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="160" y="492" text-anchor="middle" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600">Diceware Style</text>
+  <rect x="252" y="468" width="178" height="38" rx="19" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="341" y="492" text-anchor="middle" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600">Easy to Remember</text>
+  <rect x="442" y="468" width="142" height="38" rx="19" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="513" y="492" text-anchor="middle" fill="#c9d1d9" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600">High Entropy</text>
+
+  <!-- Right Tool Preview Card -->
+  <rect x="646" y="132" width="474" height="374" rx="22" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <circle cx="678" cy="164" r="6" fill="#e5534b" fill-opacity="0.75"/>
+  <circle cx="698" cy="164" r="6" fill="#e5a93c" fill-opacity="0.75"/>
+  <circle cx="718" cy="164" r="6" fill="#27c281" fill-opacity="0.75"/>
+  <text x="742" y="169" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" font-weight="700" letter-spacing="1">PASSPHRASE-GENERATOR.HTML</text>
+  
+  <rect x="678" y="204" width="408" height="56" rx="12" fill="#0d1117" stroke="#34d399" stroke-opacity="0.55"/>
+  <text x="698" y="226" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">5-WORD PASSPHRASE</text>
+  <text x="698" y="247" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15.5" font-weight="600">harbor-lantern-spruce-velvet-echo</text>
+  <rect x="678" y="276" width="408" height="56" rx="12" fill="#0d1117" stroke="#30363d" stroke-opacity="1"/>
+  <text x="698" y="298" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">CUSTOM SEPARATORS</text>
+  <text x="698" y="319" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15.5" font-weight="600">Hyphen · Space · Dot · Number</text>
+  <rect x="678" y="348" width="408" height="56" rx="12" fill="#0d1117" stroke="#30363d" stroke-opacity="1"/>
+  <text x="698" y="370" fill="#8b949e" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">NATO PHONETIC READOUT</text>
+  <text x="698" y="391" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15.5" font-weight="600">Built-in phonetic helper + .txt</text>
+  <text x="678" y="484" fill="#27c281" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="600">✓ Runs offline inside your browser — nothing leaves your device</text>
+
+  <line x1="80" y1="556" x2="1120" y2="556" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  <text x="80" y="586" fill="#6e7681" font-family="system-ui,-apple-system,sans-serif" font-size="14">The Privacy Desk · Tool Launch Series</text>
+  <text x="1120" y="586" text-anchor="end" fill="#6e7681" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13.5">theprivacydesk.online/tools.html</text>
+</svg>

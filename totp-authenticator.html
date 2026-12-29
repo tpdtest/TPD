@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="Generate and verify RFC 6238 TOTP 2FA codes 100% locally in your browser without cloud sync or tracking.">
+  <link rel="canonical" href="https://theprivacydesk.online/tools/totp-authenticator.html">
+  <title>Local 2FA (TOTP) Generator — The Privacy Desk</title>
+  <link rel="icon" href="../assets/tpd-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../theme.js"></script>
+</head>
+<body data-page="tools" data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+
+<main class="column column-wide" id="main">
+  <a class="back-link" href="../tools.html">← All privacy tools</a>
+  <header class="tool-page-heading">
+    <p class="eyebrow">CREDENTIALS · RFC 6238 · 100% LOCAL</p>
+    <h1>Local 2FA (TOTP) Generator</h1>
+    <p class="muted">Generate time-based one-time passwords (TOTP) locally from any Base32 secret or <code>otpauth://</code> URI. Useful for testing 2FA setups or emergency offline recovery.</p>
+  </header>
+
+  <div class="privacy-banner" role="note">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-1 15l-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9l-7 7z"/></svg>
+    <p><strong>Ephemeral &amp; Local:</strong> Your 2FA secret is never saved to storage or sent anywhere. Refreshing the page wipes it immediately from memory.</p>
+  </div>
+
+  <div class="studio-grid studio-2">
+    <section class="studio-card">
+      <label class="field-label" for="totp-secret">Base32 Secret Key or <code>otpauth://</code> URI</label>
+      <input id="totp-secret" type="text" placeholder="e.g. JBSWY3DPEHPK3PXP or otpauth://totp/..." autocomplete="off" spellcheck="false">
+
+      <div class="form-2col" style="margin-top: 10px;">
+        <div>
+          <label class="field-label" for="totp-digits">Digits</label>
+          <select id="totp-digits">
+            <option value="6" selected>6 digits (Standard)</option>
+            <option value="8">8 digits</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="totp-period">Period (seconds)</label>
+          <select id="totp-period">
+            <option value="30" selected>30 seconds (Standard)</option>
+            <option value="60">60 seconds</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="field-label" for="totp-alg">HMAC Algorithm</label>
+      <select id="totp-alg">
+        <option value="SHA-1" selected>SHA-1 (Standard RFC 6238)</option>
+        <option value="SHA-256">SHA-256</option>
+        <option value="SHA-512">SHA-512</option>
+      </select>
+
+      <div class="studio-btn-row" style="justify-content: flex-start; margin-top: 18px;">
+        <button type="button" class="btn btn-sm" id="totp-sample">Load Demo Secret</button>
+        <button type="button" class="btn btn-sm" id="totp-gen">Generate New Secret</button>
+        <button type="button" class="btn btn-sm" id="totp-clear">Wipe</button>
+      </div>
+      <p class="status" id="totp-status" aria-live="polite"></p>
+    </section>
+
+    <section class="studio-card studio-center">
+      <p class="eyebrow" id="totp-label">LIVE 2FA CODE</p>
+      <div class="pw-showcase totp-code-box" id="totp-code">--- ---</div>
+      <div class="totp-timer-row">
+        <div class="strength-bar-track" style="flex:1; margin:0;">
+          <div class="strength-bar-fill" id="totp-bar" style="width: 100%; background: #27c281;"></div>
+        </div>
+        <span class="small muted" id="totp-rem">30s</span>
+      </div>
+
+      <div class="studio-btn-row" style="margin-top: 18px;">
+        <button type="button" class="btn solid" id="totp-copy">Copy current code</button>
+      </div>
+
+      <div class="metric-row" style="grid-template-columns: repeat(2, 1fr); margin-top: 20px;">
+        <div class="metric-box">
+          <span class="small muted">Previous window</span>
+          <strong id="totp-prev">--- ---</strong>
+        </div>
+        <div class="metric-box">
+          <span class="small muted">Next window</span>
+          <strong id="totp-next">--- ---</strong>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="../site-config.js" defer></script>
+<script src="../tools-data.js" defer></script>
+<script src="../resources.js" defer></script>
+<script src="../posts.js" defer></script>
+<script src="../layout.js" defer></script>
+<script src="../script.js" defer></script>
+<script src="totp-authenticator.js" defer></script>
+</body>
+</html>
